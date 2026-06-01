@@ -1,0 +1,4 @@
+pip install fastapi uvicorn sqlalchemy python-jose
+pip install passlib==1.7.4 bcrypt==4.0.1
+pip install python-multipart
+pip install psycopg2

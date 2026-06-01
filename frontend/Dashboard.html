@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SpecTrade Dashboard</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <div class="layout">
+
+            <aside class="sidebar">
+                <h2>SpecTrade</h2>
+                <button onclick="loadStock()">Stock</button>
+                <button onclick="showItem()">Add Item</button>
+                <button onclick="showTransactions()">Transaction</button>
+                <button onclick="logout()">Logout</button>
+            </aside>
+
+            <main class="content" id="content">
+                <h2>Welcome</h2>
+                <p>Select an option</p>
+            </main>
+
+        </div>
+
+        <script src="js/Dashboard.js"></script>
+        <script src="js/Stock.js"></script>
+        <script src="js/Items.js"></script>
+        <script src="js/Transactions.js"></script>
+    </body>
+</html>
